@@ -1,0 +1,15 @@
+# robots.txt voor profetischatelier.nl
+
+# Algemene richtlijnen voor alle zoekmachines
+User-agent: *
+Allow: /
+
+# Geen duplicaten van .html en index.html laten indexeren
+Disallow: /*.html$
+Disallow: /index.html$
+
+# Crawldelay alleen instellen als server traag reageert
+# Crawl-delay: 10
+
+# Sitemap locatie
+Sitemap: https://www.profetischatelier.nl/sitemap.xml

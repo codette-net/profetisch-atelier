@@ -1,0 +1,33 @@
+
+      <svg width="360" height="120">
+        <rect width="40" height="40" x="0" y="0" fill="#FFF2F8" />
+        <rect width="40" height="40" x="40" y="0" fill="#FCC8E2" />
+        <rect width="40" height="40" x="80" y="0" fill="#E894C4" />
+        <rect width="40" height="40" x="120" y="0" fill="#B35590" />
+        <rect width="40" height="40" x="160" y="0" fill="#4A183A" />
+        <rect width="40" height="40" x="200" y="0" fill="#410D34" />
+        <rect width="40" height="40" x="240" y="0" fill="#38082F" />
+        <rect width="40" height="40" x="280" y="0" fill="#2F0629" />
+        <rect width="40" height="40" x="320" y="0" fill="#260523" />
+
+        <rect width="40" height="40" x="0" y="40" fill="#F2FEFF" />
+        <rect width="40" height="40" x="40" y="40" fill="#BBFEFE" />
+        <rect width="40" height="40" x="80" y="40" fill="#83F9F1" />
+        <rect width="40" height="40" x="120" y="40" fill="#49E9D5" />
+        <rect width="40" height="40" x="160" y="40" fill="#14CCAA" />
+        <rect width="40" height="40" x="200" y="40" fill="#07A37D" />
+        <rect width="40" height="40" x="240" y="40" fill="#027955" />
+        <rect width="40" height="40" x="280" y="40" fill="#005033" />
+        <rect width="40" height="40" x="320" y="40" fill="#002616" />
+        
+        <rect width="40" height="40" x="0" y="80" fill="#FCFAFB" />
+        <rect width="40" height="40" x="40" y="80" fill="#EBE6E8" />
+        <rect width="40" height="40" x="80" y="80" fill="#D9D2D6" />
+        <rect width="40" height="40" x="120" y="80" fill="#C7BFC4" />
+        <rect width="40" height="40" x="160" y="80" fill="#B5ACB2" />
+        <rect width="40" height="40" x="200" y="80" fill="#91888F" />
+        <rect width="40" height="40" x="240" y="80" fill="#6E656C" />
+        <rect width="40" height="40" x="280" y="80" fill="#4A4349" />
+        <rect width="40" height="40" x="320" y="80" fill="#262226" />
+      </svg>
+    

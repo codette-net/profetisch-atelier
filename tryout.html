@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <style>
+    body {
+      background-color: #e0e0e0;
+      background: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAG0lEQVQI12P4DwOfPn1igLOAJAOcBeLAWUAAAMu4LzUtRb/aAAAAAElFTkSuQmCC");
+      display: grid;
+      place-items: center;
+    }
+
+    main {
+      width: min(100%, 500px);
+      padding: 20px;
+      box-shadow: 0px 2px 1px -1px rgba(0,0,0,0.2),0px 1px 1px 0px rgba(0,0,0,0.14),0px 1px 3px 0px rgba(0,0,0,0.12);
+    }
+
+    .container-root {
+      color: rgba(0, 0, 0, 0.87);
+      transition: box-shadow 300ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+      background-color: #fff;
+  }
+
+
+    
+    .btnBase-root {
+      color: inherit;
+      border: 0;
+      cursor: pointer;
+      margin: 0;
+      display: inline-flex;
+      outline: 0;
+      padding: 0;
+      position: relative;
+      align-items: center;
+      user-select: none;
+      border-radius: 0;
+      vertical-align: middle;
+      -moz-appearance: none;
+      justify-content: center;
+      text-decoration: none;
+      background-color: transparent;
+      -webkit-appearance: none;
+      appearance: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    
+    .btn-root:hover {
+      background-color: transparent;
+    }
+    .btn-root {
+      color: rgba(0, 0, 0, 0.87);
+      padding: 6px 16px;
+      font-size: 0.875rem;
+      min-width: 64px;
+      box-sizing: border-box;
+      transition: background-color 250mscubic-bezier(0.4, 0, 0.2, 1) 0ms, box-shadow 250mscubic-bezier(0.4, 0, 0.2, 1) 0ms, border 250mscubic-bezier(0.4, 0, 0.2, 1) 0ms;
+      font-family: Barlow, Roboto, -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+      font-weight: 500;
+      line-height: 1.75;
+      border-radius: 4px;
+      text-transform: none;
+    }
+    
+    .btn-contained {
+      color: rgba(0, 0, 0, 0.87);
+      box-shadow: 0px 3px 1px -2px rgba(0, 0, 0, 0.2), 0px 2px 2px 0px rgba(0, 0, 0, 0.14), 0px 1px 5px 0px rgba(0, 0, 0, 0.12);
+      background-color: #e0e0e0;
+    }
+
+    .btn-contained:hover {
+      box-shadow: 0px 3px 1px -2px rgba(0, 0, 0, 0.2), 0px 2px 2px 0px rgba(0, 0, 0, 0.14), 0px 1px 5px 0px rgba(0, 0, 0, 0.12);
+      background-color: #e0e0e0;
+    }
+
+    .btn-contained:hover {
+      box-shadow: 0px 2px 4px -1px rgba(0,0,0,0.2),0px 4px 5px 0px rgba(0,0,0,0.14),0px 1px 10px 0px rgba(0,0,0,0.12);
+      background-color: #d5d5d5;
+  }
+
+    .btn-outlined {
+      color: rgba(0, 0, 0, 0.87);
+      border: 1px solid rgba(0, 0, 0, 0.23);
+      background-color: transparent;
+    }
+    
+    .btn-outlined:hover {
+      background-color: rgba(0, 0, 0, 0.04);
+    }
+    
+    .btn-text {
+      color: rgba(0, 0, 0, 0.87);
+      background-color: transparent;
+      box-shadow: none;
+    }
+    
+    .btn-text:hover {
+      background-color: rgba(0, 0, 0, 0.04);
+    }
+    
+
+
+  </style>
+
+  <main class="container-root">
+    <button class="btnBase-root btn-root btn-contained">Contained</button>
+    <button class="btnBase-root btn-root btn-outlined">Outlined</button>
+<button class="btnBase-root btn-root btn-text">Text</button>
+  </main>
+
+
+
+
+</body>
+
+</html>
