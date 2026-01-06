@@ -349,10 +349,7 @@ section .home-img {
   grid-template-rows: auto;
 }
 
-.card > h2,
-.card > h3,
-.card > h4 {
-}
+
 
 .card > img {
   aspect-ratio: var(--img-ratio);
@@ -599,7 +596,7 @@ nav ul {
     opacity: 0;
     transition: opacity 300ms ease-out;
   }
-}
+
 
 nav.open .nav-open {
   opacity: 0;
